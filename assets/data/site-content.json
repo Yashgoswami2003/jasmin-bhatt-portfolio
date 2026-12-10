@@ -1,0 +1,79 @@
+{
+  "siteMeta": {
+    "authorName": "Jasmin Bhatt",
+    "tagline": "Writer • Director • Actor • Poet • Author • Storyteller • Educator • Tax Consultant",
+    "city": "Bhavnagar • Gujarat",
+    "imdbUrl": "https://www.imdb.com/name/nm15420877/",
+    "youtubeChannel": "https://www.youtube.com/@kahaniyaan98",
+    "copyright": "© Jasmin Bhatt. All rights reserved."
+  },
+  "stats": {
+    "experience": "~20 Years",
+    "qualification": "LL.M.",
+    "awardsCount": "4 National Awards",
+    "booksCount": "2 Novels"
+  },
+  "books": [
+    {
+      "title": "EK SAMBANDH… AAVO PAN…",
+      "language": "Gujarati",
+      "badge": "Bestseller (2020–2021)",
+      "publisher": "Navbharat Sahitya Prakashan, Ahmedabad",
+      "description": "Recognized as a Bestseller during 2020–2021, this Gujarati novel explores human relationships, emotional connections, and the quiet complexities of everyday life.",
+      "amazonUrl": "https://www.amazon.in/Sambandh-Aavo-Pan-Jasmin-Bhatt/dp/9385128507",
+      "coverBase": "assets/media/books/book-ek-sambandh"
+    },
+    {
+      "title": "LOVE VS WE…",
+      "subtitle": "A Story of Distance, Desire and Belief",
+      "language": "English",
+      "badge": "Contemporary Fiction",
+      "publisher": "White Falcon Publishing",
+      "description": "Follows Shikha and Sagar navigating relationships and corporate politics in Mumbai, where ambition, temptation, and emotions challenge their understanding of love.",
+      "amazonUrl": "https://www.amazon.in/Love-Vs-We-Distance-Desire/dp/9390347335",
+      "coverBase": "assets/media/books/book-love-vs-we"
+    }
+  ],
+  "awards": [
+    {
+      "category": "OTT & Digital Cinema",
+      "title": "Four National Awards",
+      "description": "Awarded to web series Library – Ek Anokhi Varta (Written & Directed by Jasmin Bhatt)."
+    },
+    {
+      "category": "Literature (2020–2021)",
+      "title": "Bestseller Recognition",
+      "description": "Gujarati novel Ek Sambandh… Aavo Pan… (Navbharat Sahitya Prakashan) recognized as a Bestseller."
+    },
+    {
+      "category": "Theatre & Direction",
+      "title": "YES Foundation Selection",
+      "description": "Hindi theatrical production JYOT formally selected by the YES Foundation."
+    },
+    {
+      "category": "Writing & Stage",
+      "title": "2nd Rank at Saptarshi",
+      "description": "Secured Second Rank at Saptarshi for writing / theatre project SAARANSH."
+    }
+  ],
+  "poetryShows": [
+    {
+      "label": "Poetry Live Show – 1",
+      "title": "Takleef Che — Gujarati Poetry Recitation",
+      "videoId": "EFYEh8IPeIk",
+      "url": "https://youtu.be/EFYEh8IPeIk"
+    },
+    {
+      "label": "Poetry Live Show – 2",
+      "title": "Tu Mane Puch Ma — Gujarati Poetry Telling",
+      "videoId": "BJZ_AS52drI",
+      "url": "https://youtu.be/BJZ_AS52drI"
+    },
+    {
+      "label": "Poetry Live Show – 3",
+      "title": "Tu Ekli Ekli Ganganti Nahi",
+      "videoId": "WzGdD31AxrI",
+      "url": "https://youtu.be/WzGdD31AxrI"
+    }
+  ]
+}
